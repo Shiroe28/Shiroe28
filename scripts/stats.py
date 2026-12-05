@@ -61,7 +61,7 @@ def count_up(x, y, value, attrs, begin, dur=1.4, frames=28):
                    f'<set attributeName="opacity" to="1" begin="{begin + k * step:.3f}s" dur="{step * 1.02:.3f}s"/></text>')
     # dur extends while later frames would still be showing; recompute with real end
     out.append(f'<text x="{x}" y="{y}" {attrs}>{value:,}'
-               f'<set attributeName="opacity" to="0" begin="0s" dur="{begin + dur:.3f}s"/></text>')
+               f'<set attributeName="opacity" to="0" begin="0.05s" dur="{begin + dur - 0.05:.3f}s"/></text>')
     return "".join(out)
 
 
