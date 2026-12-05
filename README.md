@@ -3,7 +3,7 @@
     <td valign="middle">
       <a href="https://x.com/Sam756084612278" title="X"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><img align="right" width="26" alt="X" src="https://cdn.simpleicons.org/x/000000"></picture></a>
       <a href="https://www.linkedin.com/in/sam-richmond-go-25b0bb352" title="LinkedIn"><img align="right" hspace="6" width="26" alt="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>
-      <a href="https://sam-richmond.com" title="sam-richmond.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/srg-dark.svg"><img width="44" align="absmiddle" alt="sam-richmond.com" src="assets/srg-light.svg"></picture></a> <b>Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;👋</b>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/srg-dark.svg"><img width="44" align="absmiddle" alt="SRG" src="assets/srg-light.svg"></picture> <b>Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;👋</b>
     </td>
   </tr>
   <tr>
