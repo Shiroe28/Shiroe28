@@ -17,10 +17,10 @@ TOKEN = os.environ.get("STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
 QUERY = """
 query($login: String!, $from: DateTime!) {
   user(login: $login) {
-    publicRepos: repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
-      totalCount
-    }
+    repositories(ownerAffiliations: OWNER) { totalCount }
     pullRequests { totalCount }
+    mergedPullRequests: pullRequests(states: MERGED) { totalCount }
+    issues { totalCount }
     year: contributionsCollection(from: $from) {
       totalCommitContributions
       restrictedContributionsCount
@@ -70,13 +70,15 @@ def render(u):
         ("flame", "Contributions (last year)", u["lastYear"]["contributionCalendar"]["totalContributions"]),
         ("git-commit", f"Commits ({YEAR})", u["year"]["totalCommitContributions"] + u["year"]["restrictedContributionsCount"]),
         ("git-pull-request", "Pull requests", u["pullRequests"]["totalCount"]),
-        ("repo", "Public repos", u["publicRepos"]["totalCount"]),
+        ("git-merge", "Pull requests merged", u["mergedPullRequests"]["totalCount"]),
+        ("issue-opened", "Issues", u["issues"]["totalCount"]),
+        ("repo", "Repositories", u["repositories"]["totalCount"]),
     ]
     icons = json.loads((ROOT / "icons.json").read_text())
     text, icon, track = "#e59b4f", "#f2c14e", "#e59b4f"
     # Same aspect ratio as assets/lofi-dino.webp so both halves line up.
     W, H = 400, 281
-    lh = 50
+    lh = 40
     top = (H - lh * (len(rows) - 1)) / 2 - 4
     biggest = max(r[2] for r in rows) or 1
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub stats for {USER}">',
