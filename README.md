@@ -7,17 +7,12 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/lofi-dino.webp" alt="A yellow dino with headphones writing in a notebook by lamplight" width="310" />
-      <img src="assets/stats.svg" alt="Sam's GitHub stats" />
+      <img width="50%" src="assets/lofi-dino.webp" alt="A yellow dino with headphones writing in a notebook by lamplight" /><img width="50%" src="assets/stats.svg" alt="Sam's GitHub stats" />
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://www.doem.online/"><img width="49%" src="assets/doem.webp" alt="Do'Em: an AI day planner that turns plain-language goals into a daily timeline" /></a>
-      <a href="https://www.youtube.com/watch?v=cyMo31DR3WI"><img width="49%" src="assets/suri.webp" alt="Suri: an on-device AI scam checker for iPhone" /></a>
-      <br />
-      <a href="https://relic-steel.vercel.app/"><img width="49%" src="assets/relic.webp" alt="Relic: an interactive world-history atlas" /></a>
-      <a href="https://squeakpack.vercel.app/"><img width="49%" src="assets/squeakpack.webp" alt="SqueakPack: animated stickers with sound" /></a>
+      <a href="https://www.doem.online/"><img width="50%" src="assets/doem.webp" alt="Do'Em: an AI day planner that turns plain-language goals into a daily timeline" /></a><a href="https://www.youtube.com/watch?v=cyMo31DR3WI"><img width="50%" src="assets/suri.webp" alt="Suri: an on-device AI scam checker for iPhone" /></a><br /><a href="https://relic-steel.vercel.app/"><img width="50%" src="assets/relic.webp" alt="Relic: an interactive world-history atlas" /></a><a href="https://squeakpack.vercel.app/"><img width="50%" src="assets/squeakpack.webp" alt="SqueakPack: animated stickers with sound" /></a>
     </td>
   </tr>
   <tr>
