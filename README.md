@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td valign="middle">
-      <img align="right" height="14" alt="Profile views" src="https://komarev.com/ghpvc/?username=Shiroe28&style=flat-square&color=111111&label=views">
+      <img align="right" alt="Profile views" src="https://komarev.com/ghpvc/?username=Shiroe28&style=flat-square&color=111111&label=views">
       Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;✌️
     </td>
   </tr>
