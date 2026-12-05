@@ -107,7 +107,9 @@ def bust_cache(svg: str) -> None:
     readme = ROOT.parent / "README.md"
     v = hashlib.sha1(svg.encode()).hexdigest()[:8]
     text = readme.read_text(encoding="utf-8")
-    text = re.sub(r'assets/stats\.svg(\?v=\w+)?"', f'assets/stats.svg?v={v}"', text)
+    # Absolute raw URL: github.com/.../raw/... redirects and drops the query.
+    url = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/stats.svg?v={v}"
+    text = re.sub(r'src="[^"]*assets/stats\.svg[^"]*"', f'src="{url}"', text)
     readme.write_text(text, encoding="utf-8", newline="\n")
 
 
