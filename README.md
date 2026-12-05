@@ -12,7 +12,7 @@
       <a href="https://www.youtube.com/watch?v=cyMo31DR3WI"><img width="49%" src="assets/suri.webp" alt="Suri: an on-device AI scam checker for iPhone" /></a>
       <br />
       <a href="https://relic-steel.vercel.app/"><img width="49%" src="assets/relic.webp" alt="Relic: an interactive world-history atlas" /></a>
-      <a href="https://sam-richmond.com"><img width="49%" src="assets/portfolio.webp" alt="sam-richmond.com: my portfolio" /></a>
+      <a href="https://squeakpack.vercel.app/"><img width="49%" src="assets/squeakpack.webp" alt="SqueakPack: animated stickers with sound" /></a>
     </td>
   </tr>
   <tr>
