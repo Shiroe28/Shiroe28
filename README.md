@@ -1,9 +1,8 @@
 <table width="100%">
   <tr>
     <td valign="middle">
-      <a href="https://x.com/Sam756084612278" title="X"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><img align="right" width="26" alt="X" src="https://cdn.simpleicons.org/x/000000"></picture></a>
-      <a href="https://www.linkedin.com/in/sam-richmond-go-25b0bb352" title="LinkedIn"><img align="right" hspace="6" width="26" alt="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/srg-dark.svg"><img width="44" align="absmiddle" alt="SRG" src="assets/srg-light.svg"></picture> <b>Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;👋</b>
+      <img align="right" alt="Profile views" src="https://komarev.com/ghpvc/?username=Shiroe28&style=flat-square&color=111111&label=views">
+      <sub><b>Sam</b> · Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;✌️</sub>
     </td>
   </tr>
   <tr>
