@@ -99,7 +99,21 @@ def render(u):
     return "\n".join(out)
 
 
+def bust_cache(svg: str) -> None:
+    """Point the README at stats.svg?v=<hash> so browsers and GitHub's image
+    cache fetch the new card instead of showing a stale one."""
+    import hashlib
+    import re
+    readme = ROOT.parent / "README.md"
+    v = hashlib.sha1(svg.encode()).hexdigest()[:8]
+    text = readme.read_text(encoding="utf-8")
+    text = re.sub(r'assets/stats\.svg(\?v=\w+)?"', f'assets/stats.svg?v={v}"', text)
+    readme.write_text(text, encoding="utf-8", newline="\n")
+
+
 if __name__ == "__main__":
     out = ROOT.parent / "assets" / "stats.svg"
-    out.write_text(render(fetch()), encoding="utf-8")
-    print(out.read_text()[:0] or f"wrote {out}")
+    svg = render(fetch())
+    out.write_text(svg, encoding="utf-8")
+    bust_cache(svg)
+    print(f"wrote {out}")
