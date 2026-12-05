@@ -55,13 +55,11 @@ def render(u):
     lh, top = 30, 30
     h = top + lh * len(rows) - 6
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{h}" viewBox="0 0 400 {h}" role="img" aria-label="GitHub stats for {USER}">',
-           "<style>text{font:600 15px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif}"
-           ".v{font-weight:700}.r{opacity:0;animation:in .5s ease forwards}"
-           "@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}</style>"]
+           "<style>text{font:600 15px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif}.v{font-weight:700}</style>"]
     for i, (ic, label, value) in enumerate(rows):
         y = top + i * lh
         out.append(
-            f'<g class="r" style="animation-delay:{i * 0.12:.2f}s">'
+            f'<g>'
             f'<svg x="20" y="{y - 13}" width="16" height="16" viewBox="0 0 16 16" fill="{icon}">{icons[ic]}</svg>'
             f'<text x="46" y="{y}" fill="{text}">{label}:</text>'
             f'<text class="v" x="380" y="{y}" fill="{text}" text-anchor="end">{value:,}</text></g>')
