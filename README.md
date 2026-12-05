@@ -2,7 +2,7 @@
   <tr>
     <td valign="middle">
       <img align="right" alt="Profile views" src="https://komarev.com/ghpvc/?username=Shiroe28&style=flat-square&color=111111&label=views">
-      <sub><b>Sam</b> · Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;✌️</sub>
+      Hey! Nice&nbsp;to&nbsp;meet&nbsp;you&nbsp;✌️</sub>
     </td>
   </tr>
   <tr>
