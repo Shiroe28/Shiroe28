@@ -19,15 +19,16 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      # Needs a STATS_TOKEN secret (personal token with repo read) so private
-      # PRs and commits count. Without it, keep the last committed card.
       - name: Generate stats
-        if: ${{ env.STATS_TOKEN != '' }}
-        run: python scripts/stats.py
+        run: |
+          if [[ -z "$STATS_TOKEN" ]]; then
+            echo "::error::Add the STATS_TOKEN repository secret to refresh stats that include private activity."
+            exit 1
+          fi
+          python scripts/stats.py
         env:
           GH_USER: ${{ github.repository_owner }}
       - name: Commit if changed
-        if: ${{ env.STATS_TOKEN != '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
