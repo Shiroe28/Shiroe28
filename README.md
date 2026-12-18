@@ -2,7 +2,7 @@
   <tr>
     <td valign="middle">
   <img align="right" alt="Profile views" src="https://komarev.com/ghpvc/?username=Shiroe28&style=flat-square&color=111111&label=views">
-  AI Software Engineer. Nice to meet you 
+   Nice to meet you ✌️ 
     </td>
   </tr>
   <tr>
