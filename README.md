@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img width="50%" src="assets/lofi-dino.webp" alt="A yellow dino with headphones writing in a notebook by lamplight" /><img width="50%" src="https://raw.githubusercontent.com/Shiroe28/Shiroe28/main/assets/stats.svg?v=ba1ead47" alt="Sam's GitHub stats" />
+      <img width="50%" src="assets/lofi-dino.webp" alt="A yellow dino with headphones writing in a notebook by lamplight" /><img width="50%" src="https://raw.githubusercontent.com/Shiroe28/Shiroe28/main/assets/stats.svg?v=85292742" alt="Sam's GitHub stats" />
     </td>
   </tr>
   <tr>
