@@ -10,7 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 USER = os.environ.get("GH_USER", "Shiroe28")
-YEAR = dt.date.today().year
+# Philippine time, so the card rolls over at local midnight instead of 8 am.
+YEAR = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).year
 # STATS_TOKEN (a personal token) also counts private repos; GITHUB_TOKEN only sees public ones.
 TOKEN = os.environ.get("STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
 
