@@ -1,10 +1,12 @@
-"""Writes assets/stats.svg from the GitHub GraphQL API.
+"""Writes assets/stats-<hash>.svg from the GitHub GraphQL API.
 
 Runs in .github/workflows/stats.yml. Needs STATS_TOKEN (or GITHUB_TOKEN) and GH_USER in the env.
 """
 import datetime as dt
+import hashlib
 import json
 import os
+import re
 import urllib.request
 from pathlib import Path
 
@@ -100,23 +102,22 @@ def render(u):
     return "\n".join(out)
 
 
-def bust_cache(svg: str) -> None:
-    """Point the README at stats.svg?v=<hash> so browsers and GitHub's image
-    cache fetch the new card instead of showing a stale one."""
-    import hashlib
-    import re
+def publish(svg: str) -> Path:
+    """Save the card as assets/stats-<hash>.svg and point the README at it.
+    GitHub's image cache ignores ?v=, so only a new file name shows up right away."""
+    name = f"stats-{hashlib.sha1(svg.encode()).hexdigest()[:8]}.svg"
+    assets = ROOT.parent / "assets"
+    for old in assets.glob("stats*.svg"):
+        old.unlink()
+    (assets / name).write_text(svg, encoding="utf-8", newline="\n")
     readme = ROOT.parent / "README.md"
-    v = hashlib.sha1(svg.encode()).hexdigest()[:8]
-    text = readme.read_text(encoding="utf-8")
-    # Absolute raw URL: github.com/.../raw/... redirects and drops the query.
-    url = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/stats.svg?v={v}"
-    text = re.sub(r'src="[^"]*assets/stats\.svg[^"]*"', f'src="{url}"', text)
+    url = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/{name}"
+    text, n = re.subn(r'src="[^"]*assets/stats[^"]*"', f'src="{url}"', readme.read_text(encoding="utf-8"))
+    if n != 1:
+        raise SystemExit(f"expected one stats image in README.md, found {n}")
     readme.write_text(text, encoding="utf-8", newline="\n")
+    return assets / name
 
 
 if __name__ == "__main__":
-    out = ROOT.parent / "assets" / "stats.svg"
-    svg = render(fetch())
-    out.write_text(svg, encoding="utf-8")
-    bust_cache(svg)
-    print(f"wrote {out}")
+    print(f"wrote {publish(render(fetch()))}")
