@@ -68,8 +68,8 @@ def count_up(x, y, value, attrs, begin, dur=1.4, frames=28):
 
 def render(u):
     rows = [
-        ("flame", "Contributions (last year)", u["lastYear"]["contributionCalendar"]["totalContributions"]),
         ("git-commit", f"Commits ({YEAR})", u["year"]["totalCommitContributions"] + u["year"]["restrictedContributionsCount"]),
+        ("flame", "Contributions (last year)", u["lastYear"]["contributionCalendar"]["totalContributions"]),
         ("git-pull-request", "Pull requests", u["pullRequests"]["totalCount"]),
         ("git-merge", "Pull requests merged", u["mergedPullRequests"]["totalCount"]),
         ("issue-opened", "Issues", u["issues"]["totalCount"]),
